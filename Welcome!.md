@@ -23,9 +23,9 @@ Welcome to the BukuKita project wiki page! This project is a simple book managem
 
 Please note that this program is a simple prototype and has some limitations such as:
 
-*     The program can only search for books stored in a predefined array and cannot add or remove books from the database.
-*     The program can only accept predefined NIMs and cannot add or remove NIMs from the list of allowed users.
-*     The program can only search for one book at a time.
+*The program can only search for books stored in a predefined array and cannot add or remove books from the database.
+*The program can only accept predefined NIMs and cannot add or remove NIMs from the list of allowed users.
+*The program can only search for one book at a time.
 
 Please also note that the program is only a prototype and should not be used as a real-world library management system.
 
