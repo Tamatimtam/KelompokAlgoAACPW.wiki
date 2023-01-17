@@ -21,6 +21,8 @@ Welcome to the BukuKita project wiki page! This project is a simple book managem
 6. User can then pick a book title from the list and the program will check the availability of the book.
 7. The program has a built-in tolower() function that converts all input and stored strings to lowercase to make the search case-insensitive.
 
+* ## Disclaimer
+
 Please note that this program is a simple prototype and has some limitations such as:
 
 * *The program can only search for books stored in a predefined array and cannot add or remove books from the database.
